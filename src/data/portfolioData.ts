@@ -220,7 +220,7 @@ export const PROFILE = {
   quote:
     'I enjoy understanding how technology works behind the scenes and finding ways to make it more useful for the people who depend on it.',
   aboutParagraphs: [
-    'Through academic projects, hackathons, and my internship experience, I have explored software engineering, databases, networking, cloud platforms, DevOps, and enterprise IT.',
+    'Through projects, hackathons, certifications, and internship experience, I have developed skills across software development, cloud technologies, networking, and enterprise IT while learning how technology can solve real-world problems.',
     'Beyond code, leadership programmes, peer facilitation, and community workshops have sharpened how I communicate technical concepts clearly and collaborate across diverse teams.',
   ],
   internship: {
@@ -229,7 +229,7 @@ export const PROFILE = {
       'Supported enterprise IT operations across company offices and restaurant outlets, troubleshooting hardware and software issues, preparing user devices, maintaining POS and printer systems, and improving landlord sales reporting processes through testing and automation efforts.',
   },
   currentDirection:
-    "Through my internship and project experience, I discovered that I enjoy solving technical problems and building solutions that can improve users' daily experiences. This interest led me to pursue Software Engineering as my first-choice programme, where I hope to strengthen my skills in software development, system design and problem-solving while continuing to explore areas such as artificial intelligence and enterprise technology.",
+    "Through my internship and project experience, I discovered that I enjoy solving technical problems and building solutions that can improve users' daily experiences. My current focus is strengthening my software engineering skills while continuing to explore cloud technologies, enterprise systems, and AI-powered solutions.",
   email: 'alicialowhy@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/alicia-low-hew-yin/',
   githubUrl: 'https://github.com/allie123413/Portfolio',
@@ -1007,7 +1007,8 @@ export const JOURNEY_YEARS: JourneyYear[] = [
       {
         month: '2025',
         title: 'Food Ordering Web App & Drama Website',
-        detail: 'Shipped full-stack inventory/cart/admin workflows and an independent responsive site.',
+        detail:
+          'Developed a full-stack food ordering platform with inventory, cart, and admin management features alongside an independent responsive website.',
         targetSection: 'projects',
       },
     ],
@@ -1047,7 +1048,8 @@ export const JOURNEY_YEARS: JourneyYear[] = [
       {
         month: 'Oct 2026',
         title: 'Lee Foundation Scholarship & SYLP Leadership',
-        detail: 'Awarded the Lee Foundation Scholarship alongside SYLP and CapCut outreach.',
+        detail:
+          'Awarded the Lee Foundation Scholarship in recognition of academic performance, while contributing to SYLP and CapCut outreach initiatives.',
         targetSection: 'certificates',
       },
     ],
