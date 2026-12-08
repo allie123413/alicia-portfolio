@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-bubble: "Fredoka", "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F7F9FC;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F0F4FA;
+  --color-navy: #0E1B33;
+  --color-navy-muted: #243757;
+  --color-slate-ink: #4A5A75;
+  --color-hairline: #DCE3EE;
+  --color-cobalt: #1D4ED8;
+  --color-cobalt-hover: #1E40AF;
+  --color-cobalt-tint: #E8EFFC;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-navy);
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-display);
+  }
+
+  .font-bubble {
+    font-family: var(--font-bubble);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Balanced editorial headings with zero orphan trailing words */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Harmonious flowing multi-color gradient for ALicia / Alicia Low */
+@keyframes brand-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.brand-rainbow-flow {
+  background-image: linear-gradient(
+    90deg,
+    #2563EB 0%,
+    #06B6D4 25%,
+    #8B5CF6 50%,
+    #EC4899 75%,
+    #2563EB 100%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: brand-flow 6.5s linear infinite;
+}
+
+/* Custom calm scrollbar matching the editorial navy palette */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4D0E2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8FA3C2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
