@@ -1,3 +1,6 @@
+const assetUrl = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 export type SectionId =
   | 'home'
   | 'projects'
@@ -135,7 +138,7 @@ export const SECTIONS: SectionMeta[] = [
     label: 'Home',
     shortTitle: 'Overview & Profile',
     sceneryTitle: 'Morning Coastal Terrace',
-    sceneryImage: '/src/assets/images/scenery_home_terrace_1796621884295.jpg',
+    sceneryImage: assetUrl('/src/assets/images/scenery_home_terrace_1796621884295.jpg'),
     pattern: 'architectural-grid',
     tintOverlay: 'from-[#EFF5FF]/25 via-[#F3F7FE]/72 to-[#F3F7FE]',
     surfaceBg: '#F3F7FE',
@@ -150,8 +153,9 @@ export const SECTIONS: SectionMeta[] = [
     label: 'Projects',
     shortTitle: 'Selected Works',
     sceneryTitle: 'Harbor Glass Conservatory',
-    sceneryImage:
-      '/src/assets/images/scenery_projects_conservatory_1796621885165.jpg',
+    sceneryImage: assetUrl(
+      '/src/assets/images/scenery_projects_conservatory_1796621885165.jpg'
+    ),
     pattern: 'blueprint-dots',
     tintOverlay: 'from-[#ECF8F6]/25 via-[#F1F9F8]/74 to-[#F1F9F8]',
     surfaceBg: '#F1F9F8',
@@ -166,8 +170,9 @@ export const SECTIONS: SectionMeta[] = [
     label: 'Events',
     shortTitle: 'Leadership & Community',
     sceneryTitle: 'Sunlit Civic Courtyard',
-    sceneryImage:
-      '/src/assets/images/scenery_events_courtyard_1796621887485.jpg',
+    sceneryImage: assetUrl(
+      '/src/assets/images/scenery_events_courtyard_1796621887485.jpg'
+    ),
     pattern: 'radial-meridian',
     tintOverlay: 'from-[#FFF6EE]/25 via-[#FDF7F2]/75 to-[#FDF7F2]',
     surfaceBg: '#FDF7F2',
@@ -182,8 +187,9 @@ export const SECTIONS: SectionMeta[] = [
     label: 'Certificates',
     shortTitle: 'Awards & Credentials',
     sceneryTitle: 'Hilltop Archive Observatory',
-    sceneryImage:
-      '/src/assets/images/scenery_certificates_observatory_1796621886970.jpg',
+    sceneryImage: assetUrl(
+      '/src/assets/images/scenery_certificates_observatory_1796621886970.jpg'
+    ),
     pattern: 'topographic-contours',
     tintOverlay: 'from-[#F3F0FF]/25 via-[#F6F4FD]/76 to-[#F6F4FD]',
     surfaceBg: '#F6F4FD',
@@ -198,8 +204,9 @@ export const SECTIONS: SectionMeta[] = [
     label: 'Hackathons',
     shortTitle: 'Applied Innovation',
     sceneryTitle: 'Twilight Bridge & Lighthouse',
-    sceneryImage:
-      '/src/assets/images/scenery_hackathons_lighthouse_1796621895501.jpg',
+    sceneryImage: assetUrl(
+      '/src/assets/images/scenery_hackathons_lighthouse_1796621895501.jpg'
+    ),
     pattern: 'constellation-mesh',
     tintOverlay: 'from-[#FFF0F6]/28 via-[#FDF2F7]/76 to-[#FDF2F7]',
     surfaceBg: '#FDF2F7',
@@ -233,7 +240,9 @@ export const PROFILE = {
   email: 'alicialowhy@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/alicia-low-hew-yin/',
   githubUrl: 'https://github.com/allie123413/Portfolio',
-  admissionPortfolioPdf: '/assets/aistudio/Alicia_Low_Portfolio_Finalist_0bd3b256.pdf',
+  admissionPortfolioPdf: assetUrl(
+    '/assets/aistudio/Alicia_Low_Portfolio_Finalist_0bd3b256.pdf'
+  ),
   milestones: [
     { value: '04', label: 'Academic Awards', detail: 'Scholarship, Diploma & Module Prizes' },
     { value: '07', label: 'Industry Certs', detail: 'AWS, Cisco, Red Hat & Python' },
@@ -319,10 +328,10 @@ export const PROJECTS: ProjectItem[] = [
       },
     ],
     images: [
-      '/portfolio-media/projects/axer-architecture.jpg',
-      '/portfolio-media/projects/axer-booth-capture.jpg',
-      '/portfolio-media/projects/axer-ai-routing.jpg',
-      '/portfolio-media/projects/axer-receiving-team.jpg',
+      assetUrl('/portfolio-media/projects/axer-architecture.jpg'),
+      assetUrl('/portfolio-media/projects/axer-booth-capture.jpg'),
+      assetUrl('/portfolio-media/projects/axer-ai-routing.jpg'),
+      assetUrl('/portfolio-media/projects/axer-receiving-team.jpg'),
     ],
   },
   {
@@ -371,7 +380,7 @@ export const PROJECTS: ProjectItem[] = [
           'Diagnosed container networking and system permissions in Linux to achieve reliable, repeatable deployments.',
       },
     ],
-    image: '/portfolio-media/projects/project-devops.png',
+    image: assetUrl('/portfolio-media/projects/project-devops.png'),
   },
   {
     id: 'food-ordering-web-app',
@@ -419,7 +428,7 @@ export const PROJECTS: ProjectItem[] = [
           'Tested end-to-end ordering flows with teammates, refined UI navigation, and recorded the live walkthrough demo.',
       },
     ],
-    previewVideo: '/portfolio-media/projects/project-food-preview.mov',
+    previewVideo: assetUrl('/portfolio-media/projects/project-food-preview.mov'),
     fullVideoUrl: 'https://allie123413.github.io/Portfolio/NormalProject.mp4',
   },
   {
@@ -468,7 +477,7 @@ export const PROJECTS: ProjectItem[] = [
           'Deployed the finished site publicly on Render so readers could explore reviews anytime.',
       },
     ],
-    image: '/portfolio-media/projects/project-drama.png',
+    image: assetUrl('/portfolio-media/projects/project-drama.png'),
     liveUrl: 'https://drama-app-3o6j.onrender.com/',
   },
 ];
@@ -489,7 +498,7 @@ export const EVENTS: EventItem[] = [
       'Developed patience and adaptability across varied learning styles',
       'Simplified multi-step editing tools into intuitive hands-on guidance',
     ],
-    images: ['/portfolio-media/events/capcut.jpg'],
+    images: [assetUrl('/portfolio-media/events/capcut.jpg')],
   },
   {
     id: 'sylp-programme',
@@ -507,8 +516,8 @@ export const EVENTS: EventItem[] = [
       'Built confidence contributing thoughtfully in group forums',
     ],
     images: [
-      '/portfolio-media/events/sylp-1.jpg',
-      '/portfolio-media/events/sylp-2.jpg',
+      assetUrl('/portfolio-media/events/sylp-1.jpg'),
+      assetUrl('/portfolio-media/events/sylp-2.jpg'),
     ],
   },
   {
@@ -527,8 +536,8 @@ export const EVENTS: EventItem[] = [
       'Helped incoming cohorts settle smoothly into polytechnic life',
     ],
     images: [
-      '/portfolio-media/events/freshstart.jpg',
-      '/portfolio-media/events/orientation.jpg',
+      assetUrl('/portfolio-media/events/freshstart.jpg'),
+      assetUrl('/portfolio-media/events/orientation.jpg'),
     ],
   },
   {
@@ -546,7 +555,7 @@ export const EVENTS: EventItem[] = [
       'Connected academic CCNA concepts to production network operations',
       'Sparked stronger motivation to learn beyond the core syllabus',
     ],
-    images: ['/portfolio-media/events/conference.jpg'],
+    images: [assetUrl('/portfolio-media/events/conference.jpg')],
   },
   {
     id: 'peer-support-level-1',
@@ -563,7 +572,7 @@ export const EVENTS: EventItem[] = [
       'Strengthened supportive one-on-one communication',
       'Applied peer care principles directly during freshman onboarding',
     ],
-    images: ['/portfolio-media/events/peer-support.png'],
+    images: [assetUrl('/portfolio-media/events/peer-support.png')],
     imageFit: 'contain',
   },
   {
@@ -581,7 +590,7 @@ export const EVENTS: EventItem[] = [
       'Adapted explanations on the fly for first-time coders',
       'Cultivated patience and approachable debugging habits',
     ],
-    images: ['/portfolio-media/events/mendaki-python.png'],
+    images: [assetUrl('/portfolio-media/events/mendaki-python.png')],
     imageFit: 'contain',
   },
 ];
@@ -614,8 +623,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Academic Excellence & Merit Scholarship',
     summary:
       'Awarded the prestigious Lee Foundation Scholarship at Republic Polytechnic in recognition of sustained academic distinction, character, and active student contributions.',
-    image: '/portfolio-media/certs/lee-foundation-scholarship.jpg',
-    documentUrl: '/portfolio-media/certs/lee-foundation-scholarship.pdf',
+    image: assetUrl('/portfolio-media/certs/lee-foundation-scholarship.jpg'),
+    documentUrl: assetUrl('/portfolio-media/certs/lee-foundation-scholarship.pdf'),
   },
   {
     id: 'module-prize-ai',
@@ -627,8 +636,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Top Academic Performance (AY2025)',
     summary:
       'Recognised with the Republic Polytechnic Module Prize for outstanding academic performance in Academic Year 2025 for IT Service Operations with AI.',
-    image: '/portfolio-media/certs/module-prize-ai.jpg',
-    documentUrl: '/portfolio-media/certs/module-prize-ai.pdf',
+    image: assetUrl('/portfolio-media/certs/module-prize-ai.jpg'),
+    documentUrl: assetUrl('/portfolio-media/certs/module-prize-ai.pdf'),
   },
   {
     id: 'diploma-prize-2025',
@@ -640,8 +649,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Overall Cohort Academic Excellence',
     summary:
       'Recognised for consistent academic performance and active participation throughout my diploma studies.',
-    image: '/portfolio-media/certs/diploma-prize.png',
-    documentUrl: '/portfolio-media/certs/diploma-prize.pdf',
+    image: assetUrl('/portfolio-media/certs/diploma-prize.png'),
+    documentUrl: assetUrl('/portfolio-media/certs/diploma-prize.pdf'),
   },
   {
     id: 'directors-roll-2024',
@@ -653,8 +662,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Top 10% Cohort Standing',
     summary:
       "Achieved a place on the Director's Roll of Honour by maintaining top 10% academic performance within the Diploma in Information Technology cohort across Semesters 1 and 2.",
-    image: '/portfolio-media/certs/directors-roll.png',
-    documentUrl: '/portfolio-media/certs/directors-roll.pdf',
+    image: assetUrl('/portfolio-media/certs/directors-roll.png'),
+    documentUrl: assetUrl('/portfolio-media/certs/directors-roll.pdf'),
   },
   {
     id: 'devnet-associate',
@@ -666,8 +675,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Networking & Automation',
     summary:
       'Built practical proficiency automating network workflows using REST APIs and Python alongside software-defined networking fundamentals.',
-    image: '/portfolio-media/certs/devnet.png',
-    documentUrl: '/portfolio-media/certs/devnet.pdf',
+    image: assetUrl('/portfolio-media/certs/devnet.png'),
+    documentUrl: assetUrl('/portfolio-media/certs/devnet.pdf'),
   },
   {
     id: 'aws-cloud-architecting',
@@ -679,8 +688,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Cloud Architecture',
     summary:
       'Gained hands-on experience designing secure, resilient, and scalable cloud architectures across core AWS services including EC2, S3, and VPC.',
-    image: '/portfolio-media/certs/aws-academy.png',
-    documentUrl: '/portfolio-media/certs/aws-academy.pdf',
+    image: assetUrl('/portfolio-media/certs/aws-academy.png'),
+    documentUrl: assetUrl('/portfolio-media/certs/aws-academy.pdf'),
   },
   {
     id: 'ccna-srwe',
@@ -692,8 +701,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Enterprise Networking',
     summary:
       'Developed hands-on command configuring, securing, and troubleshooting switched, routed, and wireless network topologies.',
-    image: '/portfolio-media/certs/ccna.png',
-    documentUrl: '/portfolio-media/certs/ccna.pdf',
+    image: assetUrl('/portfolio-media/certs/ccna.png'),
+    documentUrl: assetUrl('/portfolio-media/certs/ccna.pdf'),
   },
   {
     id: 'redhat-rh134',
@@ -705,8 +714,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Advanced Linux Administration',
     summary:
       'Strengthened enterprise Linux administration skills with focus on advanced storage, security configuration, and shell automation workflows.',
-    image: '/portfolio-media/certs/redhat-rh134.png',
-    documentUrl: '/portfolio-media/certs/redhat-rh134.pdf',
+    image: assetUrl('/portfolio-media/certs/redhat-rh134.png'),
+    documentUrl: assetUrl('/portfolio-media/certs/redhat-rh134.pdf'),
   },
   {
     id: 'redhat-rh124',
@@ -718,8 +727,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Linux Fundamentals',
     summary:
       'Mastered core Linux administration fundamentals including filesystem management, permissions, service configuration, and system troubleshooting.',
-    image: '/portfolio-media/certs/redhat-rh124.png',
-    documentUrl: '/portfolio-media/certs/redhat-rh124.pdf',
+    image: assetUrl('/portfolio-media/certs/redhat-rh124.png'),
+    documentUrl: assetUrl('/portfolio-media/certs/redhat-rh124.pdf'),
   },
   {
     id: 'aws-fundamentals',
@@ -731,8 +740,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Cloud Foundations',
     summary:
       'Learned the core AWS services and cloud concepts that form the foundation for scalable and reliable cloud solutions.',
-    image: '/portfolio-media/certs/aws-fundamentals.png',
-    documentUrl: '/portfolio-media/certs/aws-fundamentals.pdf',
+    image: assetUrl('/portfolio-media/certs/aws-fundamentals.png'),
+    documentUrl: assetUrl('/portfolio-media/certs/aws-fundamentals.pdf'),
   },
   {
     id: 'pcep-python',
@@ -744,8 +753,8 @@ export const CERTIFICATES: CertificateItem[] = [
     focus: 'Python Programming',
     summary:
       'Demonstrated foundational Python programming skills, including control flow, functions, data structures, and problem-solving using code.',
-    image: '/portfolio-media/certs/pcep.png',
-    documentUrl: '/portfolio-media/certs/pcep.png',
+    image: assetUrl('/portfolio-media/certs/pcep.png'),
+    documentUrl: assetUrl('/portfolio-media/certs/pcep.png'),
   },
 ];
 
@@ -804,13 +813,13 @@ export const HACKATHONS: HackathonItem[] = [
       },
     ],
     images: [
-      '/assets/aistudio/Screenshot_2026-12-04_121325_b0ec9a50.png',
-      '/portfolio-media/hackathons/astery-smart-scan.jpg',
-      '/portfolio-media/hackathons/astery-practice.jpg',
-      '/portfolio-media/hackathons/astery-buddy-points.jpg',
-      '/portfolio-media/hackathons/astery-translation.jpg',
-      '/portfolio-media/hackathons/astery-sos.jpg',
-      '/portfolio-media/hackathons/astery-architecture.jpg',
+      assetUrl('/assets/aistudio/Screenshot_2026-12-04_121325_b0ec9a50.png'),
+      assetUrl('/portfolio-media/hackathons/astery-smart-scan.jpg'),
+      assetUrl('/portfolio-media/hackathons/astery-practice.jpg'),
+      assetUrl('/portfolio-media/hackathons/astery-buddy-points.jpg'),
+      assetUrl('/portfolio-media/hackathons/astery-translation.jpg'),
+      assetUrl('/portfolio-media/hackathons/astery-sos.jpg'),
+      assetUrl('/portfolio-media/hackathons/astery-architecture.jpg'),
     ],
   },
   {
@@ -860,8 +869,8 @@ export const HACKATHONS: HackathonItem[] = [
       },
     ],
     images: [
-      '/portfolio-media/events/dell-stage.jpg',
-      '/portfolio-media/events/dell-talk.jpg',
+      assetUrl('/portfolio-media/events/dell-stage.jpg'),
+      assetUrl('/portfolio-media/events/dell-talk.jpg'),
     ],
   },
 ];
