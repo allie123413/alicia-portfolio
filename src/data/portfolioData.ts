@@ -239,7 +239,7 @@ export const PROFILE = {
     "Through my internship and project experience, I discovered that I enjoy solving technical problems and building solutions that can improve users' daily experiences. My current focus is strengthening my software engineering skills while continuing to explore cloud technologies, enterprise systems, and AI-powered solutions.",
   email: 'alicialowhy@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/alicia-low-hew-yin/',
-  githubUrl: 'https://github.com/allie123413/Portfolio',
+  githubUrl: 'https://github.com/allie123413/alicia-portfolio',
   admissionPortfolioPdf: assetUrl(
     '/assets/aistudio/Alicia_Low_Portfolio_Finalist_0bd3b256.pdf'
   ),
